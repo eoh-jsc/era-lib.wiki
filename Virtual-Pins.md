@@ -17,9 +17,14 @@ ERa.virtualWrite(pin, 123);
 /* Send float, double */
 ERa.virtualWrite(pin, 123.456);
 
+/* Send string */
+ERa.virtualWrite(pin, "Hello");
+
 /* Send multiple pins */
 ERa.virtualWrite(pin, 123, pin2, 12.34f);
 ```
+**Note 1: ERa data type string: Not support yet.**<br>
+**Note 2: Please don't put `ERa.virtualWrite(vPin, value)` in the void loop(), use it with [ERaTimer](https://github.com/eoh-jsc/era-lib/wiki/ERaTimer).**
 ## ERA_WRITE(vPIN)
 `ERA_WRITE` is a function called every time gateway gets a down of Virtual Pin value from the ERa App:<br>
 To read the received data use:
@@ -30,4 +35,4 @@ ERA_WRITE(V0) {
 }
 ```
 ## Example with ESP32
-https://github.com/eoh-jsc/era-lib/blob/main/examples/ESP32/ESP32_VirtualPin/ESP32_VirtualPin.ino
+Example [here](https://github.com/eoh-jsc/era-lib/blob/main/examples/ESP32/ESP32_VirtualPin/ESP32_VirtualPin.ino)
