@@ -24,7 +24,7 @@ ERa.virtualWrite(pin, "Hello");
 ERa.virtualWrite(pin, 123, pin2, 12.34f);
 ```
 **Note 1: ERa data type string: Not support yet.**<br>
-**Note 2: Please don't put `ERa.virtualWrite(vPin, value)` in the void loop(), use it with [ERaTimer](https://github.com/eoh-jsc/era-lib/wiki/ERaTimer).**
+**Note 2: Please don't put `ERa.virtualWrite(vPin, value)` in the `void loop()`, use it with [ERaTimer](https://github.com/eoh-jsc/era-lib/wiki/ERaTimer).**
 ## ERA_WRITE(vPIN)
 `ERA_WRITE` is a function called every time gateway gets a down of Virtual Pin value from the ERa App:<br>
 To read the received data use:
@@ -34,5 +34,6 @@ ERA_WRITE(V0) {
     Serial.printf("Virtual pin %d get %d\r\n", pin, value);
 }
 ```
+**Note: For Virtual Pins with numbers > 99, please use `ERA_WRITE_DEFAULT()` API**
 ## Example with ESP32
 Example [here](https://github.com/eoh-jsc/era-lib/blob/main/examples/ESP32/ESP32_VirtualPin/ESP32_VirtualPin.ino)
