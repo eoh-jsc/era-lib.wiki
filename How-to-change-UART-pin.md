@@ -85,6 +85,10 @@ Change it by adding the following two _define_ lines
 #define ZIGBEE_RXD_Pin <newRxPin>
 #define ZIGBEE_TXD_Pin <newTxPin>
 ```
+Before
+```c++
+#define ERA_AUTH_TOKEN "*"
+```
 **Method 2:**<br>
 Create _HardwareSerial_ object
 ```c++
