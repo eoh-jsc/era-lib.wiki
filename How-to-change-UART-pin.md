@@ -63,7 +63,7 @@ Before
 ```c++
 ERa.begin();
 ```
-### 3. Note:
+### 3. Note
 If board have Modbus DE pin then using
 ```c++
 ERa.setModbusDEPin(dePin);
