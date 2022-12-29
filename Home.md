@@ -1,1 +1,1 @@
-Welcome to the era-lib wiki!
+Welcome to the ERa-lib wiki!
