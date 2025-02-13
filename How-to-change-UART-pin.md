@@ -30,7 +30,7 @@ Before
 ```c++
 ERa.begin();
 ```
-### 2. For Raspberry Pi
+### 2. For Linux board (Raspberry Pi, ASUS Tinker Board...)
 Create _ERaSerialLinux_ object
 ```c++
 ERaSerialLinux serialMB;
@@ -44,7 +44,7 @@ Before
 ```c++
 ERa.begin();
 ```
-### 3. Other boards
+### 3. Other boards (ESP8266, STM32...)
 
 Create _HardwareSerial_ object
 ```c++
@@ -103,7 +103,7 @@ Before
 ```c++
 ERa.begin();
 ```
-### 2. For Raspberry Pi
+### 2. For Linux board (Raspberry Pi, ASUS Tinker Board...)
 Create _ERaSerialLinux_ object
 ```c++
 ERaSerialLinux serialZB;
