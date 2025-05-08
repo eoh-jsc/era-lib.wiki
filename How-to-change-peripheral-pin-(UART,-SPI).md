@@ -117,3 +117,13 @@ Before
 ```c++
 ERa.begin();
 ```
+
+## III. SPI:
+Using
+```c++
+SPI.begin(SCK, MISO, MOSI);
+```
+Before
+```c++
+ERa.begin();
+```
